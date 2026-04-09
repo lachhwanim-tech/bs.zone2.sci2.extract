@@ -1,0 +1,6 @@
+openpyxl>=3.1.5
+pypdf>=5.4.0
+gspread>=6.1.2
+google-auth>=2.35.0
+google-api-python-client>=2.169.0
+streamlit>=1.44.0

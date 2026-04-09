@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+service-account.json
+*.log
+.streamlit/secrets.toml
+SCI_Extracted_Output.xlsx
